@@ -1,0 +1,1 @@
+const OPENAI_API_KEY='sk-example-1234567890abcdefghijklmnopqrstuv';
